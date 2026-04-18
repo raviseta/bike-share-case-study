@@ -57,3 +57,7 @@ Visualizations created:
 1. **Weekend & Summer Promotions** — Target casual riders during their peak usage periods with discounted annual membership trials
 2. **Commuter Value Campaign** — Highlight cost savings of annual membership vs repeated single-ride/day passes for frequent riders
 3. **Station-Targeted Digital Ads** — Place digital promotions at top start stations most used by casual riders
+
+## Author
+**Ravi Seta**  
+Google Data Analytics Certificate — Capstone Case Study 1
